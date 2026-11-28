@@ -1,0 +1,105 @@
+# Every tool we tested on the Gitlantis channel: the single source of this list.
+# README.md and categories/*.md are generated from this file: python scripts/build.py
+#
+# Fields:
+#   name, repo (owner/repo), category (key from [categories] below), replaces, best_for,
+#   language, license (as the project states it), verdict (treasure | good | skip),
+#   video (YouTube URL, may include &t=<seconds>s for the tool's chapter), tested (YYYY-MM-DD)
+
+[categories]
+terminal-cli = "Terminal & CLI"
+notes-productivity = "Notes & productivity"
+self-hosting = "Self-hosting & homelab"
+local-ai = "Local AI"
+developer-tools = "Developer tools"
+git = "Git & version control"
+privacy-security = "Privacy & security"
+media = "Media"
+design-creative = "Design & creative"
+web-deploy = "Web & deploy"
+desktop-apps = "Desktop apps & utilities"
+automation = "Automation"
+
+[[tool]]
+name = "ripgrep"
+repo = "BurntSushi/ripgrep"
+category = "terminal-cli"
+replaces = "grep"
+best_for = "searching big codebases: 2.2 s → 0.12 s on the Linux kernel source"
+language = "Rust"
+license = "MIT or Unlicense"
+verdict = "treasure"
+video = "https://www.youtube.com/watch?v=JfnTVgBWgJQ&t=35s"
+tested = "2026-11-27"
+
+[[tool]]
+name = "bat"
+repo = "sharkdp/bat"
+category = "terminal-cli"
+replaces = "cat"
+best_for = "reading code in the terminal, with syntax highlighting and git changes"
+language = "Rust"
+license = "MIT or Apache 2.0"
+verdict = "good"
+video = "https://www.youtube.com/watch?v=JfnTVgBWgJQ&t=108s"
+tested = "2026-11-27"
+
+[[tool]]
+name = "eza"
+repo = "eza-community/eza"
+category = "terminal-cli"
+replaces = "ls"
+best_for = "git status and icons at a glance"
+language = "Rust"
+license = "EUPL-1.2"
+verdict = "good"
+video = "https://www.youtube.com/watch?v=JfnTVgBWgJQ&t=145s"
+tested = "2026-11-27"
+
+[[tool]]
+name = "zoxide"
+repo = "ajeetdsouza/zoxide"
+category = "terminal-cli"
+replaces = "cd"
+best_for = "jumping between projects with z + part of a name"
+language = "Rust"
+license = "MIT"
+verdict = "treasure"
+video = "https://www.youtube.com/watch?v=JfnTVgBWgJQ&t=190s"
+tested = "2026-11-27"
+
+[[tool]]
+name = "fzf"
+repo = "junegunn/fzf"
+category = "terminal-cli"
+replaces = "history | grep, find"
+best_for = "finding old commands (Ctrl+R) and files (** + Tab)"
+language = "Go"
+license = "MIT"
+verdict = "treasure"
+video = "https://www.youtube.com/watch?v=JfnTVgBWgJQ&t=230s"
+tested = "2026-11-27"
+
+[[tool]]
+name = "lazygit"
+repo = "jesseduffield/lazygit"
+category = "git"
+replaces = "git add -p"
+best_for = "partial commits and reviewing changes in a terminal UI"
+language = "Go"
+license = "MIT"
+verdict = "treasure"
+video = "https://www.youtube.com/watch?v=JfnTVgBWgJQ&t=268s"
+tested = "2026-11-27"
+
+[[tool]]
+name = "btop"
+repo = "aristocratos/btop"
+category = "terminal-cli"
+replaces = "top"
+best_for = "seeing what eats your CPU and memory"
+language = "C++"
+license = "Apache 2.0"
+verdict = "good"
+video = "https://www.youtube.com/watch?v=JfnTVgBWgJQ&t=308s"
+tested = "2026-11-27"
